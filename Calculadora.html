@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora Básica</title>
+  <link rel="stylesheet" href="Style.css" />
+</head>
+<body class="dark">
+  <header class="header">
+    <h1>Calculadora Básica</h1>
+    <div class="toggle-switch">
+      <label class="switch-label">
+        <input type="checkbox" class="checkbox" id="modeToggle">
+        <span class="slider"></span>
+      </label>
+    </div>
+  </header>
+
+  <main class="calc" role="application" aria-label="Calculadora 4x5">
+    <section class="display" aria-live="polite">
+      <div id="history" class="expr" aria-label="Expresión"></div>
+      <div id="output" class="result" aria-label="Resultado">0</div>
+    </section>
+
+    <section class="keys" id="keys">
+      <!-- Fila 1 -->
+      <button class="key key-danger" data-value="C" aria-label="Limpiar todo">
+        <!-- SVG tacho -->
+        <svg viewBox="0 0 24 24" width="22" height="22">
+          <path d="M3 6h18M9 6v-.5A2.5 2.5 0 0 1 11.5 3h1A2.5 2.5 0 0 1 15 5.5V6m-8 0l1 14a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2l1-14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M10 11v6M14 11v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <button class="key" data-value="BACK" aria-label="Borrar último">
+        <!-- SVG borrador -->
+        <svg viewBox="0 0 24 24" width="22" height="22">
+          <path d="M3 14.5l7.5-7.5a2 2 0 0 1 2.8 0L21 14.7a2 2 0 0 1 0 2.8l-3.5 3.5H8.8a2 2 0 0 1-1.4-.6L3 16.9a2 2 0 0 1 0-2.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M9 18h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <button class="key" data-value="00">00</button>
+      <button class="key" data-value="0">0</button>
+
+      <!-- Fila 2 -->
+      <button class="key" data-value="1">1</button>
+      <button class="key" data-value="2">2</button>
+      <button class="key" data-value="3">3</button>
+      <button class="key key-op" data-value="+">+</button>
+
+      <!-- Fila 3 -->
+      <button class="key" data-value="4">4</button>
+      <button class="key" data-value="5">5</button>
+      <button class="key" data-value="6">6</button>
+      <button class="key key-op" data-value="-">−</button>
+
+      <!-- Fila 4 -->
+      <button class="key" data-value="7">7</button>
+      <button class="key" data-value="8">8</button>
+      <button class="key" data-value="9">9</button>
+      <button class="key key-op" data-value="*">x</button>
+
+      <!-- Fila 5 -->
+      <button class="key" data-value=".">.</button>
+      <button class="key key-op" data-value="%">%</button>
+      <button class="key key-eq" data-value="=" aria-label="igual">=</button>
+    </section>
+  </main>
+  <script src="Script.js"></script>
+</body>
+</html>
